@@ -1,2 +1,3 @@
 # Quiz game
 Basic quiz game developed using C++ 
+(Contains basic questions about programming)
