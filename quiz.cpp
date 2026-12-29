@@ -1,7 +1,7 @@
 #include <iostream>
 
 int main(){
-    
+    // adding questions
     std::string questions[] = {
         "1. Who invented C programming language?",
         "2. Which is used to print output in C++?",
